@@ -27,6 +27,7 @@ methods:
   - Descriptive statistics and rates
   - Comparison with the league champion
   - Separating descriptive findings from causal claims
+  - 3D motion design driven by the match data and synced to narration
 sources:
   - { label: "RSSSF — Ghana 2025/26 round-by-round results", url: "https://www.rsssf.org/tablesg/gha2026.html" }
   - { label: "Ghana Football Association — final 2025/26 league table", url: "https://www.ghanafa.org/official-ghana-premier-league-table-after-the-end-of-the-2025-26-season" }
