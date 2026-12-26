@@ -20,3 +20,8 @@ export const NAV = [
   { href: '/cv/', label: 'CV' },
   { href: '/contact/', label: 'Contact' },
 ];
+
+// Cloudflare Web Analytics site token (Cloudflare dashboard > Analytics & Logs >
+// Web Analytics > Add a site). Public by design: it is sent to every visitor.
+// Leave empty to turn tracking off.
+export const CF_ANALYTICS_TOKEN = '';

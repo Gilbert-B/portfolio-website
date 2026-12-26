@@ -17,13 +17,20 @@ export default defineConfig({
         "img-src 'self' data:",
         "media-src 'self'",
         "font-src 'self' https://fonts.gstatic.com",
-        "connect-src 'self'",
+        // Cloudflare Web Analytics sends page views here (see src/site.ts).
+        "connect-src 'self' https://cloudflareinsights.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto:",
         "frame-src 'none'",
         'upgrade-insecure-requests',
       ],
+      scriptDirective: {
+        resources: [
+          "'self'",
+          'https://static.cloudflareinsights.com', // Cloudflare Web Analytics beacon
+        ],
+      },
       styleDirective: {
         resources: [
           "'self'",
